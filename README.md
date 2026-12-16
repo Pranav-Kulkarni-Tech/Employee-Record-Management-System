@@ -1,7 +1,28 @@
 
 # Project Title- 👨‍💼 Employee Record Management System
 
+**A Django application for managing employee records, finding relevant department projects, and identifying skills to learn.**
 
+## 📸 Screenshots  
+
+### 🏠 **Home Interface**  
+<img width="1902" height="876" alt="home_page" src="https://github.com/user-attachments/assets/13e9e5bc-ca47-4268-b5d8-bc471d6b6f6c" />
+
+### 🏢 **Admin Portal**  
+<img width="1898" height="859" alt="admin skills" src="https://github.com/user-attachments/assets/2c6277d0-58ac-4788-badd-f3a677dce0fd" />
+<img width="1888" height="870" alt="admin_project" src="https://github.com/user-attachments/assets/6c480f83-3877-474e-8c9e-db205351c258" />
+
+  
+
+### 🆔 **Employee Profile**  
+<img width="1899" height="872" alt="emp_project" src="https://github.com/user-attachments/assets/b3b34cee-78b2-4127-ae45-06d4f947d967" />
+<img width="1902" height="870" alt="educatio" src="https://github.com/user-attachments/assets/bca090ac-4d5f-4651-a8eb-71445e859645" />
+<img width="1897" height="867" alt="emp_skill" src="https://github.com/user-attachments/assets/096d12c6-6abf-4554-b001-5a8c690a0d55" />
+
+### 💼 **Work Experience Interface**  
+<img width="1887" height="872" alt="experinece" src="https://github.com/user-attachments/assets/4f023be3-cc3c-4fc1-b899-194d430de79a" />  
+### 🎓 **Education Interface**  
+<img width="1902" height="870" alt="educatio" src="https://github.com/user-attachments/assets/bca090ac-4d5f-4651-a8eb-71445e859645" /> 
 
 ## 🚀 Technolonlgies Used-
  
@@ -19,38 +40,21 @@
 
 The **Employee Record Management System** is a **Django-based** web application designed to help organizations **store, manage, and track employee details** efficiently. It provides **secure login, record management, and data export** for HR teams.  
 
----
+## ✨ Features
 
+| Employee workspace | Admin workspace |
+|---|---|
+| Update personal details, education, work history, and skills | Review and manage employee records |
+| Discover open projects in the employee’s department | Create department projects with required and preferred skills |
+| Ask the Career Assistant which skills a project requires | Rank employee profiles using TF-IDF and cosine similarity |
+
+## 🧠 Skill matching in practice
+
+**For admins**, PeopleFlow recognizes aliases such as `JS` and `JavaScript`, weights skills using TF-IDF, and ranks profiles by cosine similarity.
+
+**For employees**, the assistant shows how many required skills their profile covers. If a project requires **Python, Django, and Docker**, an employee who lists **Python and Django** sees **2 of 3 requirements covered (66.7%)**, with **Docker** suggested next.
 ## 🚀 Features  
 
-### 📝 **Personal Details Management**  
-📂 Store and manage **employee personal details**, including:  
-- 👤 **Name**  
-- 🎂 **Birth Date**  
-- 📞 **Contact Details**  
-- 🏢 **Current Department & Designation**  
-- 📅 **Joining Date**  
-- 🚻 **Gender**  
-
----
-
-### 🎓 **Educational Information Management**  
-📖 Capture and manage **educational qualifications**, including:  
-
-✅ **Graduation and Post Graduation Details**  
-   - 📊 **Marks**  
-   - 📅 **Passing Year**  
-   - 🏛️ **College Name**  
-
-✅ **Higher Secondary Certificate (HSC) Details**  
-   - 📊 **Marks**  
-   - 📅 **Passing Year**  
-   - 🏫 **School/College Name**  
-
-✅ **Secondary School Certificate (SSC) Details**  
-   - 📊 **Marks**  
-   - 📅 **Passing Year**  
-   - 🏫 **School/College Name**  
 
 ---
 
@@ -83,38 +87,9 @@ The **Employee Record Management System** is a **Django-based** web application 
 
 
 
-## 📸 Screenshots  
 
-### 🏠 **Home Interface**  
-![Image](https://github.com/user-attachments/assets/5b75efee-78e9-4ab9-9bad-612cfe99538e)
-
-![Image](https://github.com/user-attachments/assets/b7be0712-1739-45d3-a78c-5dfae1628f3d)
-
-### 🛠️ Admin Login
-![admin photo](https://github.com/user-attachments/assets/e11a5e31-f8cc-484c-aa86-948ba895bc60)
-
-### 🏢 **Admin Portal**  
-![Image](https://github.com/user-attachments/assets/0b7f7d4d-9b96-44ee-920a-e8f1da824d0c)
-
-
-### 📌 **Admin Dashboard**  
-  ![Image](https://github.com/user-attachments/assets/0b7f7d4d-9b96-44ee-920a-e8f1da824d0c)
-
-### 👨‍💼 **Employee Dashboard**  
-![Employee Dashboard](https://github.com/PranavKulkarnipy/Employee-Record-Management-System/assets/156565305/adaf29f7-b227-4b3b-8bff-c90502c52f8b)  
-
-### 🆔 **Employee Profile**  
-![Image](https://github.com/user-attachments/assets/c1258fbf-7dbe-4762-9e94-812a39ae5d50)  
-### 💼 **Work Experience Interface**  
-![Experience](https://github.com/PranavKulkarnipy/Employee-Record-Management-System/assets/156565305/5177314d-136a-4037-81cb-9dda9ed4379c)  
-
-### 🎓 **Education Interface**  
-![Education](https://github.com/PranavKulkarnipy/Employee-Record-Management-System/assets/156565305/0d2fa689-9b69-4c52-876a-f4cf239994a8)  
 
 ### 📝 **Employee Signup Page**  
-![Employee Signup](https://github.com/PranavKulkarnipy/Employee-Record-Management-System/assets/156565305/28bf274b-e2c3-49ad-a436-33ad778bb876)  
-
-
 
 ---
 # 📥 Installation Guide  
