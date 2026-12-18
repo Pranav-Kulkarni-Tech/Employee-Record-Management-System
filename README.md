@@ -24,8 +24,6 @@
 ### 🎓 **Education Interface**  
 <img width="1902" height="870" alt="educatio" src="https://github.com/user-attachments/assets/bca090ac-4d5f-4651-a8eb-71445e859645" /> 
 
-## 🚀 Technolonlgies Used-
- 
 ## 🚀 Technologies & Skills Used
 
 - 🖥️ **Backend** · ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -44,9 +42,6 @@ The **Employee Record Management System** is a **Django-based** web application 
 ## ✨ Features
 
 
-
-## ✨ Features
-## ✨ Features
 
 | 👤 Employee Workspace | 🛠️ Admin Workspace |
 | --- | --- |
