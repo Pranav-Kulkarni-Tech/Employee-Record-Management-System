@@ -3,7 +3,7 @@
 
 ## A Django application for managing employee records, finding relevant department projects, and identifying skills to learn.**
 
-## 📸 Screenshots  
+# 📸 Screenshots  
 
 ### 🏠 **Home Interface**  
 <img width="1902" height="876" alt="home_page" src="https://github.com/user-attachments/assets/13e9e5bc-ca47-4268-b5d8-bc471d6b6f6c" />
